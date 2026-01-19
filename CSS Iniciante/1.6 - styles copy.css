@@ -1,0 +1,94 @@
+
+
+/* 
+    UNIDADES DE MEDIDA EM CSS
+    => ABSOLUTAS
+        px => PIXELS - 1/100 DE POLEGADA 0,254mm = 1px
+            o mais utilizado
+
+        cm => CENTIMETROS
+        mm => MILIMETROS
+        in => INCHES-POLEGADAS
+        pt => PONTOS
+        pc => PICAS
+    
+    => RELATIVAS
+
+        % => PORCENTAGEM
+        em => EM - emphemeral unit - unidade transitoria 
+        rem => ROOT EM
+        vw => VIEWPORT WIDTH
+        vh => VIEWPORT HEIGHT
+        vmin => VIEWPORT MINIMO
+        vmax => VIEWPORT MAXIMO
+ */
+
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+    #botão-2
+    {
+        background-color: #0000FF;
+        color: white;
+        border-color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .title 
+    {
+        color: rgb(255, 0, 0);
+        background: rgb(0, 0, 0);
+        text-align: center;
+    }
+
+    .title 
+    {
+        color: rgb(0, 0, 255);
+        background: rgb(0, 255, 0);
+        text-align: center;
+        font-weight: bold;
+        font-family: 'noto-sans', Helvetica, sans-serif;
+        font-style: italic;
+    }
+    
+    #paragrafo 
+    {
+        color: rgb(255, 166, 0);
+        font-size: 20px;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif, Helvetica, sans-serif;
+        font-style: italic;
+        line-height: 50px;
+        word-spacing: 10px;
+        text-align: center;
+    
+    }
+    
+    .botão
+    {
+        background-color: green;
+        color: white;
+        border-color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }    
+    
+    #botão-2
+    {
+        background-color: blue;
+        color: white;
+        border-color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    *
+    {
+        background: grey;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }

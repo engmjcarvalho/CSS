@@ -1,0 +1,84 @@
+/* 
+    VAMOS FALAR DE POSITION?
+    
+    Existem 5 tipos de position no CSS: static, relative, absolute, fixed e sticky.
+    Cada um deles tem uma função diferente na hora de posicionar um elemento na página.
+    
+    Vamos ver cada um deles na prática!
+        1. static: é o valor padrão de position. Os elementos são posicionados de 
+            acordo com o fluxo normal da página.
+        2. relative: o elemento é posicionado em relação à sua posição original. 
+            Podemos usar as propriedades top, bottom, left e right para movê-lo.
+        3. absolute: o elemento é posicionado em relação ao seu elemento pai
+            mais próximo que tenha position relative, absolute ou fixed. 
+            Se não houver nenhum, ele será posicionado em relação ao elemento <html>.
+        4. fixed: o elemento é posicionado em relação à janela do navegador. 
+            Ele permanece fixo na tela mesmo quando a página é rolada.
+        5. sticky: o elemento é posicionado de forma relativa até que atinja um determinado 
+            ponto de rolagem, momento em que se torna fixo.
+    
+    Vamos ver alguns exemplos práticos de cada um desses tipos de position!
+
+    position: static;
+    position: relative;
+    position: absolute;
+    position: fixed;
+    position: sticky;
+
+    PROPRIEDADES QUE FUNCIONAM COM POSITION:
+        top;
+        bottom;
+        left;
+        right;
+        z-index;
+
+*/
+
+*   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 200vh;
+    width: 200vw;
+    
+    }
+
+    .div-pai
+    {
+        position: relative;
+        background-color: rgb(0, 0, 0);
+        height: 350px;
+        width: 350px;
+        position: sticky;
+        opacity: 0.8;
+        margin: 200px;
+        top: 20px;
+        left: 20px;
+    }
+    .div-filho-1
+    {
+        background-color: lightblue;
+        height: 150px;
+        width: 150px;
+        top: 50px;
+        left: 50px;
+    }
+
+    .div-filho-2        
+    {
+        background-color: coral;
+        height: 150px;
+        width: 150px;
+        top: 100px;
+        left: 100px;
+    }
+
+    .div-filho-3        
+    {
+        
+        background-color: lightgreen;
+        height: 100px;
+        width: 100px;
+        
+    }
+

@@ -1,0 +1,61 @@
+
+
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* 
+
+    DISPLAY
+        - BLOCK
+            vem como padrão em <div> <section> <header> <footer> <h1>...<h6> <p>
+            - Oculpa 100% da largura disponível
+            - sempre ocupa toda uma linha
+            - altura automática conforme o conteúdo
+            - possui margin e padding aplicados em todas as direções (top, bottom, left, right)
+            - podemos definir largura (width) e altura (height)
+
+        - INLINE
+            vem como padrão em <span> <a> <strong> <em> <img>
+            - ocupa somente o espaço necessário para o conteúdo
+            - pode ficar lado a lado com outros elementos
+            - altura automática conforme o conteúdo
+            - possui margin e padding aplicados apenas nas direções left e right
+            - não podemos definir largura (width) e altura (height)
+        
+        - INLINE-BLOCK
+            - mistura do block com o inline
+            - ocupa somente o espaço necessário para o conteúdo
+            - pode ficar lado a lado com outros elementos
+            - altura automática conforme o conteúdo
+            - possui margin e padding aplicados em todas as direções (top, bottom, left, right)
+            - podemos definir largura (width) e altura (height)
+
+
+*/
+
+    .box
+    {
+        font-family: 'Noto Sans', sans-serif;
+        font-size: 16px;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        line-height: 100px;
+        width: 100px;
+        height: 100px;
+        margin: 10px;
+        display: inline-block;
+        background: rgb(255, 0, 191);
+    }
+
+    .box-2
+    {
+        background: rgb(0, 4, 255);
+    }
+
+    .box-3
+    {
+        background: rgb(0, 255, 42);
+    }
+
+    /* box sizing */
+

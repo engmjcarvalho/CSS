@@ -1,0 +1,23 @@
+
+
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+    * 
+    {
+        box-sizing: border-box;
+    }
+
+    .box
+    {
+        font-family: 'Noto Sans', sans-serif;
+        width: 100px;
+        height: 100px;
+        background: rgb(255, 0, 191);
+        text-align: center;
+        padding:  20px;
+        border: 10px solid rgb(0, 0, 255);
+    }
+
+
+    /* box sizing */
+

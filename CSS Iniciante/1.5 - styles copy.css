@@ -1,0 +1,50 @@
+
+
+/* 
+    UNIDADES DE MEDIDA EM CSS
+    => ABSOLUTAS
+        px => PIXELS - 1/100 DE POLEGADA 0,254mm = 1px
+            o mais utilizado
+
+        cm => CENTIMETROS
+        mm => MILIMETROS
+        in => INCHES-POLEGADAS
+        pt => PONTOS
+        pc => PICAS
+    
+    => RELATIVAS
+
+        % => PORCENTAGEM
+        em => EM - emphemeral unit - unidade transitoria 
+        rem => ROOT EM
+        vw => VIEWPORT WIDTH
+        vh => VIEWPORT HEIGHT
+        vmin => VIEWPORT MINIMO
+        vmax => VIEWPORT MAXIMO
+
+*/
+    .Vo
+    {
+        font-size: 16px;
+        background-color: lightgrey;
+    }
+
+    .Pai
+    {
+        color: rgb(255, 255, 255);
+        background: rgb(255, 0, 0);
+        width: 50vw;
+        height: 50vh;
+        font-size: 2em;
+    
+    }
+
+    .Filho
+    {
+        color: rgb(255, 255, 255);
+        background: rgb(0, 0, 255);
+        width: 50%;
+        height: 50%;
+        font-size: 2rem;
+        
+    }

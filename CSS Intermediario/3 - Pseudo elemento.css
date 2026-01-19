@@ -1,0 +1,41 @@
+/* 
+    Descrição: Estilização de Pseudo Elementos em CSS
+    Autor: Marcelo Carvalho
+    Data: 2025-01-02
+    input::placeholder
+    p::first-letter
+    p::first-line
+*/
+
+*   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        
+    }
+
+    input
+    {
+        border: red solid 2px;
+        color: gray;
+        
+    }
+
+    input::placeholder
+    {
+        color: green;
+        font-weight: bold;
+    }
+
+    p::first-letter
+    {
+        font-size: 200%;
+        color: blue;
+        font-weight: bold;
+    }
+
+    p::first-line
+    {
+        color: red;
+        font-weight: bold;
+    }

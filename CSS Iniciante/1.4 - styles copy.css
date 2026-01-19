@@ -1,0 +1,88 @@
+
+
+ /* OBRIGATORIO ; PORNTO E VIRGURA */
+
+/* 
+    CSS
+    => Folha de Estilo em Cascata
+    aplicação de cima para baixo 
+    o comando mais baixo é a prioridade 
+*/
+
+/*
+    RGB
+        Red
+        Green
+        Blue
+
+    HEXADECIMAL
+        DECIMAL (10)=> 0 1 2 3 4 5 6 7 8 9
+        HEXA (16) => 0 1 2 3 4 5 6 7 8 9 A B C D E F
+
+    https://www.w3schools.com/css/default.asp
+    https://color.adobe.com/pt/create/color-wheel
+    https://coolors.co/514b23-656839-cbc9ad-cbd0b9-bddbd0
+    
+
+*/
+
+    #botão-2
+    {
+        background-color: #0000FF;
+        color: white;
+        border-color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+
+
+    .title 
+    {
+        color: rgb(255, 0, 0);
+        background: rgb(0, 0, 0);
+        text-align: center;
+    }
+
+    .title 
+    {
+        color: rgb(0, 0, 255);
+        background: rgb(0, 255, 0);
+        text-align: center;
+    }
+    
+    #paragrafo 
+    {
+        color: rgb(255, 166, 0);
+        font-size: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    
+    .botão
+    {
+        background-color: green;
+        color: white;
+        border-color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }    
+    
+    #botão-2
+    {
+        background-color: blue;
+        color: white;
+        border-color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    *
+    {
+        background: grey;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }

@@ -1,0 +1,61 @@
+/* 
+    Descrição: Estilização de Pseudo Classes em CSS
+    Autor: Marcelo Carvalho
+    Data: 2025-01-02
+
+    PSEUDO CLASSES COMUNS:
+    1. :hover: aplica estilos quando o usuário passa o mouse sobre um elemento.
+    2. :active: aplica estilos quando o usuário clica em um elemento.
+    3. :visited: aplica estilos quando um link foi visitado.    
+    4. :focus: aplica estilos quando um elemento recebe o foco.
+    5. :nth-child(n): aplica estilos ao enésimo filho de um elemento pai.
+    6. :first-child: aplica estilos ao primeiro filho de um elemento pai.
+    7. :last-child: aplica estilos ao último filho de um elemento pai.
+    8. :not(selector): aplica estilos a todos os elementos que não correspondem ao seletor especificado.
+    9. :disabled: aplica estilos a elementos desabilitados, como campos de formulário.
+    10. :checked: aplica estilos a elementos de formulário que estão marcados, como checkboxes ou radio buttons.
+    
+*/
+
+*   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        
+    }
+
+    li:first-child
+    {
+        color: red;
+        font-weight: bold;
+    }
+
+    li:last-child
+    {
+        color: green;
+        font-weight: bold;
+    }
+
+    li:nth-child(3)
+    {
+        color: blue;
+        font-weight: bold;
+    }
+
+    li:nth-last-child(2)
+    {
+        color: rgb(128, 0, 117);
+        font-weight: bold;
+    }
+
+    span:first-child
+    {
+        color: blue;
+        font-weight: bold;
+    } 
+
+    .container :not(.excluido)
+    {
+        color: red;
+        outline: none;
+    }

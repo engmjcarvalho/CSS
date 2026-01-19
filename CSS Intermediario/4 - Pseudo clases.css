@@ -1,0 +1,102 @@
+/* 
+    Descrição: Estilização de Pseudo Classes em CSS
+    Autor: Marcelo Carvalho
+    Data: 2025-01-02
+
+    PSEUDO CLASSES COMUNS:
+    1. :hover: aplica estilos quando o usuário passa o mouse sobre um elemento.
+    2. :active: aplica estilos quando o usuário clica em um elemento.
+    3. :visited: aplica estilos quando um link foi visitado.    
+    4. :focus: aplica estilos quando um elemento recebe o foco.
+    5. :nth-child(n): aplica estilos ao enésimo filho de um elemento pai.
+    6. :first-child: aplica estilos ao primeiro filho de um elemento pai.
+    7. :last-child: aplica estilos ao último filho de um elemento pai.
+    8. :not(selector): aplica estilos a todos os elementos que não correspondem ao seletor especificado.
+    9. :disabled: aplica estilos a elementos desabilitados, como campos de formulário.
+    10. :checked: aplica estilos a elementos de formulário que estão marcados, como checkboxes ou radio buttons.
+    
+*/
+
+*   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        
+    }
+
+    
+a   {
+        color: blue;
+    }
+
+    a::before
+    {
+        content: "🚀";
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+    }
+
+    a::after
+    {
+        content: "🚀";
+        color: red;
+        font-weight: bold;
+    }
+
+    a:active
+    {
+        color: red;
+        font-weight: bold;
+    }
+
+    a:visited
+    {
+        color: purple;
+    }
+
+    a:hover
+    {
+        color: green;
+    }
+
+    input:checked
+    {
+        border: 2px solid rgb(255, 0, 0)!important;
+        color: red!important;
+        width: 20px;
+        height: 20px;
+    }
+
+    input:disabled
+    {
+        border: 2px solid gray;
+        background-color: lightgray;
+    }
+
+    input:focus
+    {
+        border: 2px solid blue;
+        background-color: lightblue;
+        outline: none;
+    }
+
+    input:read-only
+    {
+        border: 2px solid rgb(255, 0, 0) !important;
+        background-color: rgb(255, 255, 255) !important;
+    }
+
+    input:empty
+    {
+        border: 2px solid orange;
+        background-color: lightyellow;
+    }
+
+    .container
+    {
+        height: 100px;
+        width: 100px;
+        border: 2px solid green;
+        background-color: lightgreen;
+        outline: none;
+    }

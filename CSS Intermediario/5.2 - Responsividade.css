@@ -1,0 +1,59 @@
+/* 
+    Descrição: Responsividade em CSS
+    Autor: Marcelo Carvalho
+    Data: 2025-01-03
+
+    MEDIA QUERIES COMUNS:
+    1. @media (max-width: 600px): aplica estilos quando a largura da tela é menor ou igual a 600px.
+    2. @media (min-width: 601px) and (max-width:1200px): aplica estilos quando a largura da tela está entre 601px e 1200px.
+    3. @media (min-width: 1201px): aplica estilos quando a largura da tela é maior ou igual a 1201px.
+    IMPORTANTE: MEDIA QUERIES NÃO SERÁO COLOCADAS NO HTML, ELAS SÃO COLOCADAS NO CSS
+
+    all: aplica estilos para todos os dispositivos.
+    braille: aplica estilos para dispositivos braille.
+    embossed: aplica estilos para dispositivos em relevo.
+    handheld: aplica estilos para dispositivos portáteis.
+    print: aplica estilos para impressão.
+    projection: aplica estilos para projeções.
+    screen: aplica estilos para telas.
+    speech: aplica estilos para leitores de tela.
+    tv: aplica estilos para televisões.
+
+    orientação:
+    portrait: aplica estilos quando a altura da tela é maior que a largura.
+    landscape: aplica estilos quando a largura da tela é maior que a altura.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+div {
+        width: 700px;
+        height: 700px;
+        background-color: lightblue;
+    }
+
+@media print and (max-width: 600px) 
+    {
+    div {
+            background-color: lightcoral;
+            width: 200px;
+            height: 200px;
+        }
+    } 
+
+@media screen and (max-width: 600px)
+    {
+    div {
+            background-color: rgb(255, 0, 0);
+            width: 200px;
+            height: 200px;
+        }
+    } 

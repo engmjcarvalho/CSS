@@ -1,0 +1,31 @@
+/* 
+    Descrição: Estilização de Pseudo Elementos em CSS
+    Autor: Marcelo Carvalho
+    Data: 2025-01-02
+    a::before
+    a::after
+*/
+
+*   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+a   {
+        color: blue;
+    }
+
+    a::before
+    {
+        content: "🚀";
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+    }
+
+    a::after
+    {
+        content: "🚀";
+        color: red;
+        font-weight: bold;
+    }
